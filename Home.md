@@ -2,6 +2,6 @@
 
 [[linkedto]]
 
-'''csharp
+```csharp
 var x = 2
-'''
+```
