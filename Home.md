@@ -1,5 +1,5 @@
 # This is a test
-@atag @another
+:aTag:AnotherTag:
 
 ## blah
 
