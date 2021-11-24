@@ -1,1 +1,3 @@
-Welcome to the MyBrain wiki!
+# This is a test
+
+[[linkedto]]
