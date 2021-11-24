@@ -7,6 +7,7 @@
 
 ----
 
+[[a link with spaces]]
 
 [[linkedto]]
 
