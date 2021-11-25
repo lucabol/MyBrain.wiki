@@ -1,20 +1,4 @@
-# This is a test
-:aTag:AnotherTag:
+# Home
+:structure:
 
-## blah
-
-### rah
-
-----
-
-[[a link with spaces]]
-
-[[linkedto]]
-
-```csharp
-var x = 2
-```
-
-{{{
-var x = 2
-}}}
+Zettelkasten..................................................[[zettelkasten]]
