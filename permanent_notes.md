@@ -4,13 +4,13 @@
 A permanent note is the concise expression of exactly one thought.
 The basic principles to follow are:
 
-One thought per note..........................................[[one_thought]]
-In your own words.............................................[[your_words]]
-Maximize connections..........................................[[connections]]
-Tags for retrieval............................................[[use_tags]]
-Add citation..................................................[[citations]]
-Negate the thought............................................[[negate_thought]]
-Fit a single screen...........................................(Ahrens :120)
+* One thought per note ➢ [[one_thought]]
+* In your own words ➢ [[your_words]]
+* Maximize connections ➢ [[connections]]
+* Tags for retrieval ➢ [[use_tags]]
+* Add citation ➢ [[citations]]
+* Negate the thought ➢ [[negate_thought]]
+* Fit a single screen ➢ (Ahrens :120)
 
 The structure is fixed (Zettelkasten.de):
 

@@ -1,4 +1,4 @@
 # Home
 :structure:
 
-Zettelkasten..................................................[[zettelkasten]]
+* [[zettelkasten]]
